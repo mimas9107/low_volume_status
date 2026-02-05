@@ -1,0 +1,1 @@
+SUBSYSTEM=="power_supply", KERNEL=="ACAD", ACTION=="change", RUN+="/usr/local/bin/low_volume_on_battery.sh"
