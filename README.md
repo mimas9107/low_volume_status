@@ -1,4 +1,14 @@
+---
+name:          "README.md"
+description:   "電源狀態自動音量控制專案說明"
+created_date:  "2026/06/18 10:00:00"
+modified_date: "2026/06/18 10:00:00"
+project_version: "1.0.0"
+document_version: "1.0.0"
+agent_sign: ['mimas9107', 'gemini cli/gemini-2.0-flash-thinking-exp']
+---
 # 電源狀態自動音量控制 (Low Volume on Battery)
+
 
 此專案旨在解決在圖書館等安靜場所使用 Debian 13 (GNOME/PipeWire) 筆電時，避免拔除電源後音量過大造成的困擾。
 
